@@ -5,7 +5,7 @@ labels: [needs-triage]
 body:
   - type: markdown
     attributes:
-      value: "Remove private data first. Do not upload chats, archive files, passwords, recovery keys, or unredacted screenshots."
+      value: "This report will be public. Remove private data first. Do not upload chats, archive files, passwords, recovery keys, or unredacted screenshots."
   - type: input
     id: build
     attributes:
