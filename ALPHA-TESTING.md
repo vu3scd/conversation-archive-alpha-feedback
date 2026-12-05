@@ -1,6 +1,6 @@
 # Conversation Archive alpha testing
 
-Use the build shared with you privately. Note the version and build shown in the app. Use a separate test archive.
+This is a public issue tracker. Reports are visible to anyone and require a GitHub account. Use the build shared with you privately. Note the version and build shown in the app. Use a separate test archive.
 
 1. Install and launch the app, then try application sign-in and archive unlock.
 2. Import from Signal Desktop once. Note the result counts and any error.
