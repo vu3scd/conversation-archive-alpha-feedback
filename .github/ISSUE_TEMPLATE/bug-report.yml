@@ -1,0 +1,43 @@
+name: Alpha bug report
+description: Report an installation, sign-in, or import problem
+title: "[Alpha bug] "
+labels: [needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: "Remove private data first. Do not upload chats, archive files, passwords, recovery keys, or unredacted screenshots."
+  - type: input
+    id: build
+    attributes:
+      label: App version and build number
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS version and Mac architecture
+      placeholder: "For example: macOS 15.6, Apple Silicon"
+    validations:
+      required: true
+  - type: input
+    id: workflow
+    attributes:
+      label: Workflow and Signal Desktop version, if relevant
+      placeholder: "For example: direct Desktop import, Signal 8.37.0"
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected result and actual result
+      description: Include the exact error if reporting one. Remove personal details.
+    validations:
+      required: true
+  - type: input
+    id: frequency
+    attributes:
+      label: How often does it happen?
