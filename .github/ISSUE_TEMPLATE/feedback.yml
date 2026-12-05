@@ -13,6 +13,6 @@ body:
     id: feedback
     attributes:
       label: What were you trying to do, and what got in the way?
-      description: Keep personal or Signal data out of your report.
+      description: This report will be public. Keep personal or Signal data out of it.
     validations:
       required: true
